@@ -16,11 +16,4 @@ Bazowy zbiór danych jest udostępniany na licencji CDLA-Sharing-1.0. Każda red
 
 Oryginalne opracowanie:
 > Eldan, R., & Li, Y. (2023). *TinyStories: How Small Can Language Models Be and Still Speak Coherent English?* arXiv:2305.07759.
-
-```bibtex
-@article{eldan2023tinystories,
-  title={TinyStories: How Small Can Language Models Be and Still Speak Coherent English?},
-  author={Eldan, Ronen and Li, Yuanzhi},
-  journal={arXiv preprint arXiv:2305.07759},
-  year={2023}
-}
+https://arxiv.org/abs/2305.07759
