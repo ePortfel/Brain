@@ -4,7 +4,7 @@ https://youtube.com/playlist?list=PLbobwDjwxDAc
 
 Cykl jest projektem edukacyjnym - warsztatem z tworzenia dużego modelu językowego (LLM) w warunkach domowych.
 
-Repozytorium zawiera kod źródłowy pisany podczas odcinków cyklu w konwencji nazewnictwa Brain i numer odcinka.
+Repozytorium zawiera kod źródłowy pisany podczas odcinków cyklu.
 
 Odcinek 1:
 Film: https://youtu.be/Z_t0NTQpBHs
