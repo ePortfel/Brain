@@ -1,4 +1,4 @@
-Projekt Brain z cyklu filmów "Własny LLM" na kanale Fundamental AI:
+# Projekt Brain z cyklu filmów "Własny LLM" na kanale Fundamental AI:
 
 https://youtube.com/playlist?list=PLbobwDjwxDAc
 
@@ -15,6 +15,8 @@ Film: https://youtu.be/49St9mxUDcE
 Odcinek 3: 
 Film: https://youtu.be/riiu2GjKzFk
 Kod: https://github.com/ePortfel/Brain/tree/main/Brain3
+
+# Informacja o danych treningowych
 
 Repozytorium nie zawiera ani nie redystrybuuje zbioru danych treningowych. Skrypt ładujący (`data.py`) pobiera rekordy strumieniowo bezpośrednio z Hugging Face w trakcie działania i zapisuje lokalny wycinek na dysku.
 
