@@ -3,8 +3,14 @@ https://youtube.com/playlist?list=PLbobwDjwxDAc
 
 Repozytorium zawiera kod źródłowy pisany podczas odcinków cyklu w konwencji nazewnictwa Brain i numer odcinka.
 
+Odcinek 1:
+Film: https://youtu.be/Z_t0NTQpBHs
+
+Odcinek 2:
+Film: https://youtu.be/49St9mxUDcE
+
 Odcinek 3: 
-Film:
+Film: https://youtu.be/riiu2GjKzFk
 Kod: https://github.com/ePortfel/Brain/tree/main/Brain3
 
 Repozytorium nie zawiera ani nie redystrybuuje zbioru danych treningowych. Skrypt ładujący (`data.py`) pobiera rekordy strumieniowo bezpośrednio z Hugging Face w trakcie działania i zapisuje lokalny wycinek na dysku.
