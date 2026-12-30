@@ -1,6 +1,8 @@
 Projekt Brain z cyklu filmów "Własny LLM" na kanale Fundamental AI:
 https://youtube.com/playlist?list=PLbobwDjwxDAc
 
+Cykl jest projektem edukacyjnym - warsztatem z tworzenia dużego modelu językowego (LLM) w warunkach domowych.
+
 Repozytorium zawiera kod źródłowy pisany podczas odcinków cyklu w konwencji nazewnictwa Brain i numer odcinka.
 
 Odcinek 1:
